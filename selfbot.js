@@ -23,7 +23,7 @@ const client = new Client({
 
 // Self-bot configuration
 const config = {
-    token: process.MTU2MzA5MjcwMDQ0MDQyODU3NA.G6PF44.Z_y-QFLp7zCG7yz51-WKHapoyL4vKS3YcL9oJs, // User account token, NOT bot token
+    token: MTU2MzA5MjcwMDQ0MDQyODU3NA.G6PF44.Z_y-QFLp7zCG7yz51-WKHapoyL4vKS3YcL9oJs, // User account token, NOT bot token
     status: 'online',
     activity: {
         name: 'Online 24/7',
